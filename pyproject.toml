@@ -27,8 +27,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/graylayer-labs/rl-core"
-Issues = "https://github.com/graylayer-labs/rl-core/issues"
+Repository = "https://github.com/eoin-james-portfolio/rl-core"
+Issues = "https://github.com/eoin-james-portfolio/rl-core/issues"
 
 
 [build-system]

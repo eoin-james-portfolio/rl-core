@@ -55,3 +55,7 @@ runs/
 outputs/
 checkpoints/
 wandb/
+
+# Claude Code local state
+.claude/worktrees/
+CLAUDE.local.md
